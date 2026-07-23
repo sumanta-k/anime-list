@@ -1,0 +1,24 @@
+{
+  "name": "anime-list",
+  "version": "1.0.0",
+  "description": "anime list ",
+  "keywords": [
+    "anime",
+    "node.js"
+  ],
+  "homepage": "https://github.com/sumanta-k/anime-list#readme",
+  "bugs": {
+    "url": "https://github.com/sumanta-k/anime-list/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumanta-k/anime-list.git"
+  },
+  "license": "ISC",
+  "author": "sumanta",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app.js"
+  }
+}
